@@ -30,6 +30,7 @@ export function meta() {
 
 const PHONE = "+27 66 023 9877";
 const WA = "27660239877";
+const WA_QUOTE_URL = `https://wa.me/${WA}?text=${encodeURIComponent("Hi Volt Spark & Crank, I need help with my car.")}`;
 const NAVY = "#0F1F2B";
 const LIME = "#C6F432";
 
@@ -144,7 +145,7 @@ export default function HomeRoute() {
                 {l}
               </a>
             ))}
-            <a href="#quote" className="rounded-md bg-[#C6F432] px-4 py-2 font-bold text-[#0F1F2B] hover:brightness-95">
+            <a href={WA_QUOTE_URL} target="_blank" rel="noopener" className="rounded-md bg-[#C6F432] px-4 py-2 font-bold text-[#0F1F2B] hover:brightness-95">
               Get a quote
             </a>
           </nav>
@@ -166,7 +167,7 @@ export default function HomeRoute() {
             Quality car batteries, plus expert repair and replacement of alternators and starters. Honest diagnosis, fair pricing, fast turnaround.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#quote" className={`${btn} bg-[#C6F432] text-[#0F1F2B]`}>Get a free quote</a>
+            <a href={WA_QUOTE_URL} target="_blank" rel="noopener" className={`${btn} bg-[#C6F432] text-[#0F1F2B]`}>Get a free quote</a>
             <a href={`https://wa.me/${WA}?text=${encodeURIComponent("Hi Volt Spark & Crank, I need help with my car.")}`} target="_blank" rel="noopener" className={`${btn} bg-[#25d366] text-[#08240f]`}>
               <IconBrandWhatsapp size={20} /> WhatsApp us
             </a>
