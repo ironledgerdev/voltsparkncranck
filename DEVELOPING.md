@@ -230,7 +230,7 @@ agentChat.submit("Generate something");
 
 ## Database & Environment Variables
 
-Local development uses PGlite at `data/pglite`. For production and shared environments, set `DATABASE_URL` to a persistent hosted PostgreSQL database.
+Local development uses PGlite at `data/pglite`. On Netlify, `@netlify/database` enables managed PostgreSQL provisioning, and the build and server use the injected `NETLIFY_DB_URL` when no database override is set. The production deploy runs the existing Agent-Native release migrations against that database before publishing.
 
 Real credential values belong only in local `.env` files, deployment configuration, or registered secrets/settings UI. Never commit, document, log, return, paste, or include real keys, tokens, webhook URLs, signing secrets, or private data in examples; use empty values or obvious placeholders.
 
@@ -242,7 +242,8 @@ SQL for additive migrations, health checks, or carefully scoped maintenance.
 
 | Variable        | Required                     | Description                                                                   |
 | --------------- | ---------------------------- | ----------------------------------------------------------------------------- |
-| `DATABASE_URL`  | Production yes, local dev no | PostgreSQL or PGlite database URL (local dev default: `pglite:./data/pglite`) |
+| `DATABASE_URL`  | Optional override             | PostgreSQL URL; Netlify deploys fall back to the managed connection when unset. |
+| `BETTER_AUTH_SECRET` | Required for deployed auth | Stable signing secret (at least 32 characters), stored in the deployment environment for builds and functions. |
 | `AUTH_DISABLED` | Optional                     | Set to `true` or `1` to skip login/signup (local dev/preview only)            |
 
 ## Extensions (Framework Feature)
