@@ -17,17 +17,6 @@ import {
   IconMinus,
 } from "@tabler/icons-react";
 
-export function meta() {
-  return [
-    { title: "Volt Spark & Crank | Batteries, Alternators & Starters" },
-    {
-      name: "description",
-      content:
-        "Car batteries, plus alternator and starter repair and replacement in Randburg. Honest diagnosis, fair pricing, fast turnaround.",
-    },
-  ];
-}
-
 const PHONE = "+27 66 023 9877";
 const WA = "27660239877";
 const WA_QUOTE_URL = `https://wa.me/${WA}?text=${encodeURIComponent("Hi Volt Spark & Crank, I need help with my car.")}`;
