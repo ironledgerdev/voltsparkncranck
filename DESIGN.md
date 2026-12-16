@@ -38,14 +38,14 @@ visual direction — read and preserve them on every subsequent build; do not
 re-derive a new direction. The first UI pass must fill these fields in as
 part of that build, not leave them as an empty template.
 
-- Product mode: `operate` | `read` | `persuade` | `experience`
-- Audience and cadence:
-- Visual world (name + the feeling it creates):
-- Palette family + neutral undertone:
-- Type treatment:
-- Composition:
-- Shape language:
-- Anti-references (defaults this app must not drift toward):
+- Product mode: `persuade`
+- Audience and cadence: Local drivers with a car that will not start; one-off, urgent visits.
+- Visual world (name + the feeling it creates): Workshop electrics — deep ink navy with electric lime spark; trustworthy, quick, technical.
+- Palette family + neutral undertone: Navy #0F1F2B + lime #C6F432 accent; cool, slightly green-tinted neutrals. Professional.
+- Type treatment: Bold geometric headings, system sans body.
+- Composition: Dark hero, light content bands, lime CTA strip, scroll reveals.
+- Shape language: Rounded 8-16px cards, pill badges, lime left-border accents.
+- Anti-references (defaults this app must not drift toward): generic gray SaaS, purple gradients, cluttered garage-flyer styling.
 
 ## Agent-Native is structural, not visual
 
