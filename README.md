@@ -1,26 +1,19 @@
-# My App
+# Volt Spark & Crank
 
-An app built with [Builder.io](https://www.builder.io) on the
-[Agent-Native](https://agent-native.com?utm_source=github&utm_medium=referral&utm_content=fusion-starter-readme) framework. Replace this paragraph with
-what the app does and who it's for.
+Static React + Vite site for car batteries, alternator, and starter services.
 
-## Develop locally
+## Development
 
 ```bash
-cp .env.example .env
-corepack enable
-pnpm install
-pnpm dev
+npm install
+npm run dev
 ```
 
-`.env.example` sets `AUTH_DISABLED=true` as a commented-out option; uncomment it
-to skip sign-in while developing.
+## Build
 
-## Project layout
+```bash
+npm run build
+npm run preview
+```
 
-- `app/`: routes and UI components
-- `actions/`: operations shared by the UI and the app's agent
-- `server/`: server plugins and the database client
-- `drizzle/`: schema and migrations; start with `drizzle/START_HERE.md`
-
-Framework docs: [agent-native.com/docs](https://agent-native.com/docs?utm_source=github&utm_medium=referral&utm_content=fusion-starter-readme).
+The output is written to `dist/`. Netlify builds it with `npm run build` and publishes `dist` (see `netlify.toml`). No environment variables are required.
